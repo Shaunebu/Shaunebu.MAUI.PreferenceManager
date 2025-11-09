@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="Shaunebu.MAUI.PreferenceManager.Client.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+            <!--  Header  -->
+            <Label
+                FontAttributes="Bold"
+                FontSize="24"
+                HorizontalOptions="Center"
+                Text="Shaunebu.MAUI.PreferenceManager Demo" />
+
+            <!--  Status  -->
+            <Frame Padding="10" BackgroundColor="LightGray">
+                <Label x:Name="StatusLabel" Text="Ready..." />
+            </Frame>
+
+            <!--  Basic Operations Section  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Basic Operations" />
+
+                    <Button
+                        x:Name="BasicOpsBtn"
+                        Clicked="OnBasicOpsClicked"
+                        Text="Demo Basic Operations" />
+
+                    <Button
+                        x:Name="GetAllBtn"
+                        Clicked="OnGetAllClicked"
+                        Text="Show All Preferences" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--  Secure Storage Section  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Secure Storage" />
+
+                    <Button
+                        x:Name="SecureStorageBtn"
+                        Clicked="OnSecureStorageClicked"
+                        Text="Demo Secure Storage" />
+
+                    <Button
+                        x:Name="GetSecureBtn"
+                        Clicked="OnGetSecureClicked"
+                        Text="Show Secure Data" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--  Complex Objects Section  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Complex Objects" />
+
+                    <Button
+                        x:Name="ComplexObjBtn"
+                        Clicked="OnComplexObjClicked"
+                        Text="Save Complex Object" />
+
+                    <Button
+                        x:Name="GetComplexBtn"
+                        Clicked="OnGetComplexClicked"
+                        Text="Get Complex Object" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--  Typed Settings Section  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Typed Settings" />
+
+                    <Button
+                        x:Name="TypedSettingsBtn"
+                        Clicked="OnTypedSettingsClicked"
+                        Text="Save Typed Settings" />
+
+                    <Button
+                        x:Name="GetTypedBtn"
+                        Clicked="OnGetTypedClicked"
+                        Text="Load Typed Settings" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--  Migration Section  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Migration" />
+
+                    <Button
+                        x:Name="MigrationBtn"
+                        Clicked="OnMigrationClicked"
+                        Text="Demo Migration" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--  Clear Data Section  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Data Management" />
+
+                    <Button
+                        x:Name="RemoveKeyBtn"
+                        Clicked="OnRemoveKeyClicked"
+                        Text="Remove 'StringValue' Key" />
+
+                    <Button
+                        x:Name="ClearAllBtn"
+                        BackgroundColor="LightCoral"
+                        Clicked="OnClearAllClicked"
+                        Text="Clear All Preferences" />
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--  Results Display  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Results" />
+                    <ScrollView HeightRequest="200">
+                        <Label x:Name="ResultsLabel" />
+                    </ScrollView>
+                </VerticalStackLayout>
+            </Frame>
+
+            <!--  Change Log  -->
+            <Frame>
+                <VerticalStackLayout Spacing="10">
+                    <Label
+                        FontAttributes="Bold"
+                        FontSize="18"
+                        Text="Change Log (Observable)" />
+                    <ScrollView HeightRequest="150">
+                        <Label x:Name="ChangeLogLabel" />
+                    </ScrollView>
+                    <Button
+                        x:Name="ClearLogBtn"
+                        Clicked="OnClearLogClicked"
+                        Text="Clear Log" />
+                </VerticalStackLayout>
+            </Frame>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
